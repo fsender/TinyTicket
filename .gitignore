@@ -41,3 +41,6 @@ Desktop.ini
 extra/data
 extra/oldver
 extra/releases
+
+main/.opencode
+main/opencode.json
