@@ -1,0 +1,30 @@
+hard buy addr:
+https://fengmm521.taobao.com/
+wechat:woodmage
+bilibili:https://space.bilibili.com/166287840
+demo source code:https://gitee.com/woodcol/pytouch
+
+ ets Jan  8 2013,rst cause:2, boot mode:(3,7)
+
+load 0x40100000, len 31212, room 16 
+tail 12
+chksum 0xbb
+ho 0 tail 12 room 4
+load 0x3ffe8000, len 1060, room 12 
+tail 8
+chksum 0xf2
+load 0x3ffe8430, len 1124, room 0 
+tail 4
+chksum 0x27
+csum 0x27
+rf cal sector: 1019
+freq trace enable 0
+rf[112] : 00
+rf[113] : 00
+rf[114] : 01
+
+SDK ver: 2.2.0-dev(9422289) compiled @ Nov  3 2017 19:40:08
+phy ver: 1136_0, pp ver: 10.2
+
+mode : softAP(4a:55:1?
+J峆瞆#?繲琶肵奩刾華n茯?林饰侵QJ?夾Iq?荓赬-虿PII蹸薡?薳	犞^7sMT'詗?Z?先烛?[JVyL蘳	

@@ -1,0 +1,1 @@
+esptool --chip esp32s3 erase_region 0x9000 0x7000
