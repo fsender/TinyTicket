@@ -259,4 +259,4 @@ TinyTicket/
 
 ## 许可证
 
-MITNC-1.0
+MITNC-1.1
